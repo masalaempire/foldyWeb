@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foldy — Fold paper with your MacBook lid</title>
+  <meta name="description" content="A free origami app for MacBook. Place a crease, lower your lid to fold the paper, and learn to make a paper airplane in 12 guided steps.">
+  <meta name="theme-color" content="#faf9f5">
+  <link rel="canonical" href="https://foldy.simonlm.one/">
+  <meta property="og:title" content="Foldy — Origami for MacBook">
+  <meta property="og:description" content="Draw a crease. Lower your lid. Watch the paper fold.">
+  <meta property="og:image" content="https://foldy.simonlm.one/media/cover.jpg">
+  <meta property="og:url" content="https://foldy.simonlm.one/">
+  <link rel="icon" href="media/foldy.png">
+  <link rel="preload" as="font" href="fonts/jakarta.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="foldy.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17.05 12.54c-.03-2.87 2.34-4.25 2.44-4.32-1.34-1.96-3.43-2.23-4.17-2.26-1.77-.18-3.46 1.05-4.36 1.05-.9 0-2.29-1.03-3.77-1C5.25 6.04 3.45 7.14 2.45 8.87.37 12.46 1.92 17.76 3.94 20.68c.99 1.42 2.16 3.02 3.71 2.96 1.49-.05 2.05-.96 3.85-.96s2.31.96 3.88.93c1.6-.03 2.62-1.45 3.6-2.89 1.13-1.65 1.6-3.25 1.63-3.33-.04-.01-3.53-1.35-3.56-4.85zM14.12 4.1c.83-1 1.4-2.38 1.25-3.75-1.19.05-2.64.8-3.5 1.81-.76.88-1.45 2.3-1.27 3.65 1.33.1 2.68-.68 3.52-1.71z"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .65a11.6 11.6 0 0 0-3.67 22.6c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.92-1.37-3.92-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.27 3.39.97.1-.75.41-1.27.74-1.56-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.19-3.12-.12-.29-.52-1.47.12-3.08 0 0 .98-.31 3.19 1.19A11.2 11.2 0 0 1 12 6.24c.98 0 1.97.13 2.91.38 2.21-1.5 3.18-1.19 3.18-1.19.65 1.61.24 2.79.12 3.08.74.82 1.19 1.85 1.19 3.12 0 4.45-2.72 5.43-5.3 5.72.42.36.79 1.07.79 2.15v3.19c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .65Z"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.75" stroke="currentColor" fill="none" stroke-width="1.7"/><path fill="currentColor" d="M9.5 8.2q0-1 .9-.48l6.15 3.78q.8.5 0 1l-6.15 3.78q-.9.52-.9-.48Z"/></symbol>
+  <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<header id="top" class="wrap">
+  <a href="#top" class="brand"><img src="media/foldy.png" alt="" width="54" height="54">Foldy</a>
+  <nav aria-label="Main">
+    <a href="#how">How it works</a><a href="#features">Features</a><a href="#faq">FAQ</a>
+    <a class="github" href="https://github.com/masalaempire/foldy"><svg aria-hidden="true"><use href="#github"/></svg>GitHub<svg class="ext" aria-hidden="true"><use href="#external"/></svg></a>
+  </nav>
+</header>
+<main>
+  <section class="hero wrap" aria-labelledby="title">
+    <div class="pitch">
+      <h1 id="title">Fold paper<br><em>with your lid.</em></h1>
+      <p>Origami for your MacBook. Draw a crease, then lower your screen to fold the paper.</p>
+      <div class="actions">
+        <a class="download" href="download/Foldy-0.5.0.dmg" download><svg aria-hidden="true"><use href="#apple"/></svg>Download for Mac</a>
+        <a class="watch" href="media/trailer.mp4"><svg aria-hidden="true"><use href="#play"/></svg>Watch trailer</a>
+      </div>
+      <a class="requirement" href="#compatibility">Free · macOS 14+ · Apple silicon MacBook with lid sensor <span aria-hidden="true">↘</span></a>
+    </div>
+    <div class="desk">
+      <div class="flight" aria-hidden="true">
+        <svg viewBox="0 0 370 166" fill="none"><path d="M5 155C57 38 199 15 193 81C187 145 54 90 172 52C225 35 275 83 356 16" stroke="currentColor" stroke-width="2.2" stroke-dasharray="6 8" stroke-linecap="round"/></svg>
+        <img src="media/plane.webp" alt="">
+      </div>
+      <div class="model" role="slider" aria-label="Try folding the paper by dragging the lid up or down" aria-orientation="vertical" aria-valuemin="74" aria-valuemax="114" aria-valuenow="104" aria-valuetext="104 degrees" tabindex="0">
+        <img id="mac" draggable="false" src="media/lid-6.webp" width="1440" height="1152" fetchpriority="high" alt="Foldy on a MacBook with the top corner of a sheet folding over">
+      </div>
+      <div class="hint" aria-hidden="true"><svg viewBox="0 0 80 58"><path d="M74 49Q19 60 10 7M3 24 10 6 26 20"/></svg>Drag the lid!</div>
+    </div>
+  </section>
+  <section id="how" class="steps">
+    <div class="wrap">
+      <h2>How it <em>works.</em></h2>
+      <ol>
+        <li><div class="sketch"><svg viewBox="0 0 220 150" aria-hidden="true"><g transform="rotate(-10 110 75)"><path class="sheet" d="M60 11h95v128H60z"/><path class="dash" d="M60 81 130 11"/><circle cx="60" cy="81" r="3"/><circle cx="130" cy="11" r="3"/><path class="arrow" d="m125 16 8 34 7-12 13-3Z"/></g></svg></div><h3>Draw a crease</h3><p>Hold <kbd>Shift</kbd> and drag across the sheet. A little preview shows where the fold will land.</p></li>
+        <li><div class="sketch"><svg viewBox="0 0 220 150" aria-hidden="true"><path class="sheet" d="M29 108 116 83 195 108 109 137Z"/><path class="sheet" d="M116 83 195 108 189 42 109 18Z"/><path class="dash" d="M116 83 55 42 135 66 195 108"/><path d="M93 22Q59 17 41 53m-3-17 2 19 18-6"/><path class="paper" d="m137 40 30 9 3 36-30-8Z"/><path d="m138 55 14-10"/></svg></div><h3>Lower the lid</h3><p>Move your MacBook lid down. Foldy reads the hinge angle and bends the paper as you move.</p></li>
+        <li><div class="sketch"><svg viewBox="0 0 220 150" aria-hidden="true"><path class="sheet" d="m25 70 167-51-81 114-21-30-29 14-2-31Z"/><path class="paper" d="m59 86 133-67L90 103l-29 14Z"/><path d="M61 117 76 95 192 19M76 95l14 8M32 106l-18 8m37 9-17 13m51-4-6 9"/></svg></div><h3>Hold the fold</h3><p>Fold flat or pause halfway. Hold still through the countdown to keep a wing at just the right angle.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section id="features" class="wrap features">
+    <h2>On your <em>desk.</em></h2>
+    <div class="showcase">
+      <div class="art" aria-hidden="true"><img src="media/feature-4.webp" alt="" loading="lazy" width="1160" height="890"></div>
+      <div class="choices">
+        <details name="desk" open data-picture="4"><summary>Make a paper airplane</summary><p>Follow the blue dots from the first crease to the last wing. You make every fold yourself. Press <kbd>P</kbd> to replay the 12-step tour on a fresh sheet.</p></details>
+        <details name="desk" data-picture="0"><summary>Pick a flap or a whole stack</summary><p>Check the floating preview, then click a tip to fold it on its own. Option-click to reach the far side, or press <kbd>B</kbd> to fold underneath.</p></details>
+        <details name="desk" data-picture="1"><summary>Unfold and try again</summary><p>Lift the lid during a bend to ease the paper back down. After a fold sets, press <kbd>U</kbd> to open it. The crease stays, ready to use again.</p></details>
+        <details name="desk" data-picture="2"><summary>Look under the wings</summary><p>Drag to orbit in 3D, press <kbd>F</kbd> to flip the sheet, or pinch to zoom in. Watch the shadows shift as you turn the paper in the light.</p></details>
+        <details name="desk" data-picture="3"><summary>Draw on either side</summary><p>Pull off the marker cap and drag the tip to draw. Hold Space to lift it between strokes. Your ink stays on the same side through every fold.</p></details>
+        <details name="desk" data-picture="5"><summary>Keep a desk full of ideas</summary><p>Take a new A4 sheet from the stack or press <kbd>S</kbd> for a square. Switch sheets with Tab and drop scraps in the bin. Foldy saves your desk on your Mac.</p></details>
+      </div>
+    </div>
+  </section>
+  <section class="wrap faq" id="faq">
+    <h2>Before you <em>fold.</em></h2>
+    <div>
+      <details id="compatibility" open><summary>Will Foldy work on my Mac?</summary><p>You need an Apple silicon MacBook running macOS 14 or later with a compatible lid angle sensor. Check the angle display in Foldy as you move the screen. If the angle doesn’t update, you won’t be able to fold. Sensor support varies by model and macOS version.</p></details>
+      <details id="install"><summary>How do I install it?</summary><p>Open the downloaded DMG and drag Foldy into Applications. Eject the disk image and open Foldy from Applications. Version 0.5.0 is ad hoc signed and hasn’t been notarized by Apple, so macOS may block it. You can also <a href="https://github.com/masalaempire/foldy#build">build Foldy from source</a>.</p></details>
+      <details><summary>Can I fold with a mouse?</summary><p>The MacBook on this page is a demo. In Foldy, you use the pointer to place creases, move the sheet and draw. Only the movement of your MacBook lid makes a fold.</p></details>
+      <details><summary>Can I make any origami model?</summary><p>You can make straight folds one at a time, including on raised flaps. Complex pocket folds and paper collisions aren’t simulated, so layers can pass through one another.</p></details>
+      <details><summary>Does Foldy need an internet connection?</summary><p>No. Foldy reads the angle of your lid locally and saves your paper and ink on your Mac. It’s free and <a href="https://github.com/masalaempire/foldy">open source</a>.</p></details>
+    </div>
+  </section>
+  <section class="get">
+    <img src="media/foldy.png" alt="" width="102" height="102" loading="lazy">
+    <h2>Make your first <em>fold.</em></h2>
+    <a class="download" href="download/Foldy-0.5.0.dmg" download><svg aria-hidden="true"><use href="#apple"/></svg>Download for Mac</a>
+    <p>Foldy 0.5.0 · Apple silicon · macOS 14+</p>
+    <a href="#install">Installation notes</a>
+  </section>
+</main>
+<footer class="wrap"><a href="https://simonlm.one">© 2026 SimonLM</a><a href="https://github.com/masalaempire/foldy/blob/main/LICENSE">MIT License</a><a href="https://github.com/masalaempire/foldy">GitHub ↗</a></footer>
+<dialog aria-label="Foldy trailer">
+  <button aria-label="Close trailer" type="button">×</button>
+  <video controls playsinline preload="none" poster="media/cover.jpg" aria-label="Foldy, a 36-second product demonstration with music and no speech">
+    <source src="media/trailer.mp4" type="video/mp4">
+    <track kind="captions" src="media/trailer.vtt" srclang="en" label="English">
+  </video>
+</dialog>
+</body>
+</html>
